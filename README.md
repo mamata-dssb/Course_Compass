@@ -21,7 +21,7 @@ It has two parts:
 
 | Folder | Content |
 | --- | --- |
-| `docs/` | Source PDFs: DSSB handbook, SCM handbook, Policies for Academic Master Studies v8.2, Admission and Enrollment Policy v3.1 |
+| `docs/` | Download links for the source PDFs (DSSB and SCM handbooks 2026, master policies v8.2, admission and entrance policies). The PDFs are not stored in the repo. |
 | `data/` | Course table extracted from the DSSB and SCM handbooks |
 | `recommender/` | Recommender and study planner code |
 | `rag/` | Handbook assistant code |
@@ -40,10 +40,10 @@ It has two parts:
 
 ## API key
 
-The assistant uses the Claude API. Put the key in a file named `.env` in the main folder:
+The assistant uses the Claude API. Create a file named `.env` in the main folder with this line, and paste your key directly after the `=`:
 
 ```
-ANTHROPIC_API_KEY=your-key-here
+ANTHROPIC_API_KEY=
 ```
 
 `.env` is listed in `.gitignore`, so it is never uploaded. Never paste the key into code or into this repo.

@@ -13,3 +13,13 @@ venv/
 # System files
 .DS_Store
 Thumbs.db
+
+# Learning copies with study comments
+learning/
+
+# University PDFs and the chunks built from them (download links in docs/README.md)
+docs/*.pdf
+rag/chunks.json
+
+# Local working files
+Claude outputs/
