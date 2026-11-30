@@ -239,18 +239,17 @@ tab_planner, tab_recommender, tab_catalog, tab_part2 = st.tabs(
 with tab_planner:
     st.subheader("🛠️ Customize or Override Your 3 Elective Modules (15 ECTS)")
     st.caption(
-        "The AI Solver has pre-selected the optimal valid 3-module schedule below. "
+        "The planner has pre-selected the highest-scoring valid combination of 3 electives below. "
         "Swap any elective to test real-time prerequisite, co-requisite, and semester availability validation."
     )
 
     all_elective_codes = list(ELECTIVE_MODULES.keys())
-    rec_score_lookup = {r.module.code: r.match_percentage for r in recommendations}
+    rec_score_lookup = {r.module.code: r.total_score for r in recommendations}
 
     def format_elective_option(code: str) -> str:
         m = ELECTIVE_MODULES[code]
         sem_str = ",".join(str(s) for s in m.semesters)
-        pct = rec_score_lookup.get(code, 50)
-        return f"[{pct}% Match] {m.code}: {m.title} ({m.track} | Sem {sem_str})"
+        return f"[{rec_score_lookup[code]:.0f} pts] {m.code}: {m.title} ({m.track} | Sem {sem_str})"
 
     col_e1, col_e2, col_e3 = st.columns(3)
     with col_e1:
@@ -307,7 +306,7 @@ with tab_planner:
     # --- ECTS Tracking Metrics & Progress Bars ---
     st.subheader("📈 ECTS Credit Tracking & Curriculum Compliance")
     m_col1, m_col2, m_col3, m_col4, m_col5 = st.columns(5)
-    m_col1.metric("Total Degree ECTS", f"{plan_result.total_ects:.1f} / 120.0", delta="Valid" if plan_result.total_ects == 120.0 else "Invalid")
+    m_col1.metric("Total ECTS (of 120)", f"{plan_result.total_ects:.1f}", delta="Valid" if plan_result.total_ects == 120.0 else "Invalid")
     m_col2.metric("Semester 1 Load", f"{plan_result.semester_ects[1]:.1f} ECTS", delta="Target: 30.0")
     m_col3.metric("Semester 2 Load", f"{plan_result.semester_ects[2]:.1f} ECTS", delta="Target: 30.0" if plan_result.semester_ects[2] == 30 else f"{plan_result.semester_ects[2] - 30:+.1f} (Internship shift)")
     m_col4.metric("Semester 3 Load", f"{plan_result.semester_ects[3]:.1f} ECTS", delta="Target: 30.0" if plan_result.semester_ects[3] == 30 else f"{plan_result.semester_ects[3] - 30:+.1f} (Internship shift)")
@@ -405,7 +404,7 @@ with tab_recommender:
                 <div class="rec-card">
                     <strong>#{rank} • {mod.code}: {mod.title}</strong> {in_plan_badge}
                     <span style="float:right; background:#0054a6; color:white; padding:2px 10px; border-radius:12px; font-size:0.85rem;">
-                        {rec.match_percentage}% Match ({rec.total_score:.1f} pts)
+                        {rec.total_score:.1f} pts
                     </span><br/>
                     <small style="color:#4a5568;">
                         <strong>Track:</strong> {mod.track} | <strong>Available:</strong> {sem_badges} |
@@ -454,4 +453,6 @@ with tab_catalog:
 # TAB 4: RAG HANDBOOK ASSISTANT
 # ------------------------------------------------------------------------------
 with tab_part2:
-    render_rag_tab()
+    plan_notes = "\n".join(f"- {note}" for note in plan_result.errors + plan_result.warnings) or "- None"
+    plan_electives = [f"{ELECTIVE_MODULES[code].title} (Sem {sem})" for sem, code in plan_result.selected_electives.items() if code in ELECTIVE_MODULES]
+    render_rag_tab(f"{generate_markdown_report(profile, plan_result)}\n\n## 4. Rule Notes\n{plan_notes}", plan_electives)

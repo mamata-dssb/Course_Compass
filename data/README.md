@@ -1,1 +1,1 @@
-Course table extracted from the DSSB and SCM handbooks (Daniel and Chaitanya).
+The course data used by the planner is in `recommender/curriculum_data.py`. It was entered from the DSSB MSc Handbook 2026. Two points are still open: the semester of the internship and the prerequisite of Sustainable Cities and Transportation.

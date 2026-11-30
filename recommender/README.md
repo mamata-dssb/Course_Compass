@@ -1,8 +1,11 @@
-Recommender and study planner code (Daniel).
+Study planner, elective recommender and the app (Daniel).
 
-Run the full app from the main folder (the Handbook Assistant tab needs the steps in `rag/README.md` first):
+- `app.py` is the Streamlit app with all four tabs.
+- `planner_engine.py` scores the electives and builds and checks the 4 semester plan.
+- `curriculum_data.py` holds the DSSB modules, taken from the DSSB MSc Handbook 2026.
+
+Run the app from the main folder, after the setup in the main `README.md`:
 
 ```
-pip install -r recommender/requirements.txt -r rag/requirements.txt
-streamlit run recommender/app.py
+python -m streamlit run recommender/app.py
 ```

@@ -38,7 +38,6 @@ class StudentProfile:
 class ElectiveRecommendation:
     module: Module
     total_score: float
-    match_percentage: int
     semantic_score: float
     track_bonus: float
     remedial_bonus: float
@@ -194,7 +193,6 @@ def recommend_electives(profile: StudentProfile) -> List[ElectiveRecommendation]
                 reasons.append("Includes a major presentation component matching your preference (+12 pts)")
 
         total_raw = sem_score + track_bonus + remedial_bonus + background_bonus + assessment_bonus
-        match_pct = int(np.clip(round(total_raw), 12, 99))
 
         if not reasons:
             reasons.append(f"Provides interdisciplinary breadth in {mod.track} ({mod.assessment})")
@@ -203,7 +201,6 @@ def recommend_electives(profile: StudentProfile) -> List[ElectiveRecommendation]
             ElectiveRecommendation(
                 module=mod,
                 total_score=round(total_raw, 2),
-                match_percentage=match_pct,
                 semantic_score=round(sem_score, 1),
                 track_bonus=track_bonus,
                 remedial_bonus=remedial_bonus,
@@ -499,7 +496,7 @@ def generate_markdown_report(profile: StudentProfile, plan: StudyPlanResult) -> 
         f"- **Self-Assessment (1-5):** Calculus/LinAlg: `{profile.calc_linalg_rating}/5` | Probability/Stats: `{profile.prob_stats_rating}/5` | Python/R: `{profile.prog_rating}/5`",
         f"- **Assessment Preference:** {profile.assessment_pref}",
         f"- **Internship Track:** {'Path B — 10 ECTS Internship (Keeping ' + profile.kept_career_module + ')' if profile.do_internship else 'Path A — Capstone Project + All 3 Career Electives'}",
-        f"- **Validation Status:** {'VALID (Obeys all Fall 2026 Examination Regulations)' if plan.is_valid else 'INVALID (Contains Rule Violations)'}",
+        f"- **Validation Status:** {'VALID (passes all rule checks in this app)' if plan.is_valid else 'INVALID (Contains Rule Violations)'}",
         "",
         "## 2. Semester-by-Semester Schedule (120 ECTS)",
     ]

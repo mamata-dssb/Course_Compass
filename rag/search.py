@@ -11,11 +11,13 @@ def tokenize(text):
     return re.findall(r"[a-z0-9]+", text.lower())
 
 
-chunks = json.loads(CHUNKS.read_text(encoding="utf-8"))
-bm25 = BM25Okapi([tokenize(c["text"]) for c in chunks])
+chunks = json.loads(CHUNKS.read_text(encoding="utf-8")) if CHUNKS.exists() else []
+bm25 = BM25Okapi([tokenize(c["text"]) for c in chunks]) if chunks else None
 
 
 def search(question, k=TOP_K):
+    if bm25 is None:
+        raise RuntimeError("rag/chunks.json is missing. Download the PDFs into docs/ and run python rag/make_chunks.py.")
     scores = bm25.get_scores(tokenize(question))
     best = sorted(range(len(chunks)), key=lambda i: scores[i], reverse=True)[:k]
     return [(chunks[i], scores[i]) for i in best]
