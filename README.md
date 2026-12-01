@@ -4,12 +4,12 @@ Course planner and handbook assistant for master students at Constructor Univers
 
 The app has four tabs:
 
-1. **Study planner:** builds a 4 semester plan with 120 ECTS for the MSc DSSB from the student's background, skill ratings and interests, and checks semester availability, prerequisites and the 120 ECTS total.
-2. **Elective recommender:** ranks the 14 DSSB electives for the student and shows how each score is made.
-3. **Module catalog:** all DSSB modules from the 2026 handbook.
-4. **Handbook assistant:** answers questions about programme rules and admission from five official documents and shows the page each fact comes from. If the student allows it, it also uses their plan from tab 1.
+1. **Study planner:** builds a 4 semester plan with 120 ECTS for the MSc DSSB or the MSc SCM from the student's background and interests, and checks semester availability, prerequisites and the 120 ECTS total.
+2. **Elective recommender:** ranks the electives (14 in DSSB, 5 in SCM) for the student and shows how each score is made.
+3. **Module catalog:** all modules of the chosen programme from its 2026 handbook.
+4. **Handbook assistant:** answers questions about programme rules and admission from five official documents and shows the page each fact comes from. If the student allows it, it also uses their plan from tab 1. An applicant check compares an English test score with the minimum and lists the documents to submit.
 
-The planner covers the MSc DSSB only. The assistant reads both the DSSB and the SCM handbooks.
+The planner and the assistant cover both the MSc DSSB and the MSc SCM.
 
 ## Team
 
@@ -26,7 +26,7 @@ The planner covers the MSc DSSB only. The assistant reads both the DSSB and the 
 | Folder | Content |
 | --- | --- |
 | `docs/` | Download links for the source PDFs. The PDFs are not stored in the repo. |
-| `recommender/` | The app (`app.py`), the planner and recommender, and the course data |
+| `recommender/` | The app (`app.py`), the planners and recommenders, and the course data for DSSB and SCM |
 | `rag/` | Handbook assistant |
 | `data/` | Note on where the course data is |
 | `evaluation/` | Test questions and results (in progress) |

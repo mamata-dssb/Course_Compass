@@ -6,8 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "rag"))
 sys.path.append(str(ROOT / "recommender"))
 
-from answer import answer, FALLBACK, PLAN_WORDS
-from search import search
+from answer import find_sources, generate, FALLBACK
 from curriculum_data import ELECTIVE_MODULES
 from planner_engine import (
     StudentProfile,
@@ -18,7 +17,7 @@ from planner_engine import (
 )
 
 QUESTIONS = Path(__file__).parent / "test_questions.csv"
-RESULTS = Path(__file__).parent / "results.csv"
+RESULTS = Path(__file__).parent / "results_v2.csv"
 
 profile = StudentProfile(
     background="Social Sciences (Sociology, Politics, Media)",
@@ -42,9 +41,9 @@ with QUESTIONS.open(encoding="utf-8") as f:
 rows = []
 for q in questions:
     is_plan = q["type"] == "plan"
-    text, _ = answer(q["question"], plan_text if is_plan else None, plan_terms if is_plan else "")
-    query = f"{q['question']} {plan_terms}" if is_plan and PLAN_WORDS.search(q["question"]) else q["question"]
-    found = [f"{chunk['source']}:{chunk['page']}" for chunk, _ in search(query)]
+    results = find_sources(q["question"], plan_terms if is_plan else "")
+    text = generate(q["question"], results, plan_text if is_plan else None)
+    found = [f"{chunk['source']}:{chunk['page']}" for chunk, _ in results]
     expected = [p for p in q["expected_pages"].split(";") if p]
     if expected:
         page_found = "yes" if any(p in found for p in expected) else "no"

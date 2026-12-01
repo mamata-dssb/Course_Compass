@@ -25,12 +25,13 @@ from planner_engine import (
 
 sys.path.append(str(Path(__file__).resolve().parent.parent / "rag"))
 from rag_tab import render_rag_tab
+from scm_app import render_scm_app
 
 # ==============================================================================
 # PAGE CONFIGURATION & STYLING
 # ==============================================================================
 st.set_page_config(
-    page_title="Constructor University | MSc DSSB AI Course Advisor",
+    page_title="Constructor University | AI Course Advisor",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -70,11 +71,18 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+with st.sidebar:
+    programme = st.radio("Master programme", ["MSc DSSB", "MSc SCM"], horizontal=True)
+
+if programme == "MSc SCM":
+    render_scm_app(render_rag_tab)
+    st.stop()
+
 # Header Banner
 st.markdown(
     """
     <div class="main-header">
-        <h1>🎓 Constructor University — AI Course Advisor & Study Planner</h1>
+        <h1>🎓 Constructor University | AI Course Advisor & Study Planner</h1>
         <p>MSc in Data Science for Society and Business (DSSB) • Fall 2026 Curriculum Regulations • Module: MDSSB-DSAI-02</p>
     </div>
     """,
