@@ -1,0 +1,243 @@
+id,type,question,expected_answer,expected_source,answer,judge_1,judge_2
+1,rule,How many attempts do I get at an exam?,"A failed module or module component (44% or lower) can in general be repeated two times, so three attempts in total, unless the assessment type says otherwise.","Master Policies v8.2, p.19","I don't have the exact rules for your programme, so I'd rather not give you a number that could be wrong. At Constructor University, the number of attempts at a module exam is set by the Academic Regulations and your programme's Study and Examination Regulations. Typically, a failed exam can be retaken, but the total number of attempts per module is capped, and there are specific rules on when and how resits are scheduled.
+
+To get the correct answer for your programme:
+
+- **Check the Academic Regulations and your programme's Study and Examination Regulations**, which are on the university website or in the student portal.
+- **Ask the Registrar's Office or Student Services**, who can confirm how many attempts you have and the deadlines.
+- **Talk to your programme coordinator or academic advisor** if you're worried about a specific module, since they can explain options like resits, repeat exams, or leave-of-absence rules.
+
+If you tell me which programme you're in, I can help you figure out what to ask or where to look.",missed,
+2,rule,What happens if I fail all attempts of a mandatory module?,"It is ultimately failed and cannot be repeated. The Master's degree of the programme will not be granted, and the student is disenrolled unless they continue in a different programme.","Master Policies v8.2, p.19","At most universities, including Constructor University, failing a mandatory module for the last time usually means you can no longer complete the programme. I don't have the exact current wording of Constructor's rules, so please check the official sources, but the general pattern is:
+
+1. **Retake:** You normally get a limited number of attempts, often one resit (sometimes more), for each module. The rules for timing and format are in the Academic Regulations and the programme's examination rules.
+2. **Final failure:** If you fail the last permitted attempt of a mandatory module, you typically lose your examination entitlement for that programme. This can lead to exmatriculation (ending your enrolment).
+3. **Electives:** If the module is an elective rather than mandatory, you can often replace it with another elective.
+4. **Appeals:** There is usually a formal process to contest an assessment, and sometimes a hardship or exceptional-circumstances procedure. Deadlines are short, so act quickly.
+
+To get a definite answer for your situation, contact the Student Services or Academic Advising office, or your programme director. Check the Academic Regulations and your programme's examination regulations on the university website. If you're worried about a specific module, talk to the instructor early. Many students who are at risk of failing can get support before the final attempt.",partly,
+3,rule,What is the minimum grade to pass a module?,45% or higher (weighted average; each component 45% or higher when components are examined separately). In numerical grades: 4.33 or better.,"Master Policies v8.2, p.18","I don't have the exact passing threshold for Constructor University's master's programmes, so I don't want to give you a number that might be wrong. The authoritative source is the **Examination Regulations** and the **Academic Regulations** for your programme, which set out the grading scale and the minimum grade needed to pass a module. The Registrar's Office can also confirm it.
+
+Many international universities use the ECTS grading scale, where grades A to E are passing and FX or F are failing, but please check this against Constructor's own documents.",missed,
+4,rule,How is my overall grade (GPA) calculated?,"Registrar Services calculates a cumulative GPA from all modules that count towards the 120 ECTS of the degree, weighted by ECTS credit points.","Master Policies v8.2, p.18","At Constructor University, your overall GPA is generally a **credit-weighted average** of your course grades. The exact scale and rules are set out in the university's Academic Regulations and Examination Regulations for your programme, so check those for the authoritative version. In general terms:
+
+1. **Each graded course gets a grade point value** from the university's grading scale, which converts letter or numerical grades into points.
+2. **Each course is weighted by its credit points** (ECTS), so a 10-credit course counts more than a 5-credit course.
+3. **Multiply each course's grade points by its credits**, add these products together, and **divide by the total credits** of the graded courses.
+
+Example: if you got 3.5 in a 10-credit course and 2.5 in a 5-credit course:
+(3.5 × 10 + 2.5 × 5) ÷ (10 + 5) = (35 + 12.5) ÷ 15 ≈ 3.17
+
+Some points vary by programme, so confirm them with the Registrar's Office or your programme office:
+- Whether the master's thesis is included in the GPA or reported separately
+- Whether failed or repeated courses are counted
+- Whether pass/fail components are excluded
+
+If you tell me which programme you're in or what your transcript shows, I can help you work through the calculation.",partly,
+5,rule,Can I start the Master thesis before I finish all core modules?,"No. The thesis module lists the six core modules (DSOC-01, DSOC-02, DTRANS-01, DTRANS-02, DSAI-01, DSAI-02) as prerequisites.","DSSB Handbook 2026, p.101-102","Usually not. Most master's programmes, including those at Constructor University, tie thesis eligibility to completing a set amount of coursework first. That often means a minimum number of ECTS credits, and sometimes specific core modules must be passed before you can register.
+
+I can't confirm the exact rule for your programme, so check these sources:
+
+- **The Study and Examination Regulations (Prüfungsordnung)** for your programme. The section on the master thesis states the prerequisites for registration.
+- **The programme handbook or module guide**, which often shows the thesis timeline.
+- **Your academic advisor or the programme coordinator**, who can tell you whether an exception or early start is possible in your case.
+
+If you're planning your semesters, ask the coordinator these questions:
+1. How many credits or which modules must I complete before registering for the thesis?
+2. Can I register while a few core modules are still outstanding, and if so, what conditions apply?
+3. Does the thesis have to be completed within a specific period after registration?",partly,
+6,rule,What do I need to do if I am ill on an exam day?,"Get a sick certificate from a qualified physician that confirms the date and time of the in-person visit, and submit it to Registrar Services by the third calendar day.","Master Policies v8.2, p.21","If you become ill on an exam day at Constructor University, you should generally:
+
+1. **Contact the course instructor and the Examinations Office (or Student Services) as soon as possible**, ideally before the exam starts. If you can't reach them in time, notify them as soon as you are able.
+2. **Get a medical certificate** from a doctor. Many universities require one to be submitted within a short deadline, so check the exact requirement and timeframe.
+3. **Submit the certificate and your request** through the official channel the university specifies. This may be the Examinations Office, Student Services, or the Registrar.
+4. **Ask about a make-up exam or deferral.** If the absence is approved, you usually get a chance to sit the exam later rather than receiving a failing grade.
+
+Because the exact deadlines, forms, and whether a doctor's note is required can change, please confirm them in the Examination Regulations or the Academic Catalogue, or ask the Examinations Office directly. If you're unwell on a day with an exam, it's wise to contact them right away.",partly,
+7,rule,Can credits from my previous university be recognized?,"Yes, as transfer credit points. Submit the Transfer Credit Form, the module syllabi and an official transcript to Registrar Services. They are accepted if they do not differ significantly in content, learning outcomes, scope, level or quality.","Master Policies v8.2, p.22","Possibly. Constructor University in Bremen can consider credits from previous studies, but I don't have the exact rules for each master's programme, and they can vary.
+
+Recognition usually depends on:
+
+- **Relevance:** The courses need to match the content and learning outcomes of modules in your target programme.
+- **Level and grades:** Credits are typically from a comparable graduate or undergraduate level, with a passing or minimum grade.
+- **Institution:** The previous university is generally expected to be recognized or accredited.
+- **Limits:** There is usually a maximum share of the programme that can be credited through prior learning.
+
+To apply, you will typically need official transcripts and course descriptions or syllabi, often with ECTS credit information, and you may need to submit a formal request for recognition.
+
+For a definitive answer, contact the Admissions Office or the director of your programme. If you tell me which master's programme you're interested in and where you studied, I can help you work out what to ask or prepare.",partly,
+8,rule,Who is my academic advisor?,"Every student is assigned a faculty member for academic advising upon enrollment, and students may change their advisor.","Master Policies v8.2, p.7","I can't see your student records, so I don't know who your academic advisor is. Here are the best ways to find out:
+
+- **Student portal:** Your assigned advisor is often listed in your student profile or on the portal's advising pages.
+- **Program coordinator:** The coordinator for your master's programme can tell you who advises students in your program.
+- **Student Services or Academic Advising office:** They can confirm your advisor and help if you haven't been assigned one yet.
+- **Your welcome or onboarding emails:** These sometimes name your advisor or explain how the assignment works.
+
+If you tell me your programme, I can share general information about how advising usually works for it, though I can't confirm the specific person assigned to you.",missed,
+9,rule,How do I register my thesis and thesis supervisor?,"Register the thesis module, the topic and the supervisor with Registrar Services at the beginning of the semester, by the add/drop deadline. The supervisor is a Constructor University faculty member.","Master Policies v8.2, p.15","At Constructor University, thesis registration usually involves recording your topic and supervisor with your programme office, but the exact form, deadline, and approval steps depend on your programme, so I can't give you the precise procedure with confidence.
+
+To find out:
+
+1. **Check your programme handbook or thesis guidelines.** These typically set out the registration timing, required forms, and minimum requirements for supervisors.
+2. **Contact your programme's Academic Office or Programme Coordinator.** They can confirm the registration process and whether it's done through an online portal or a paper form.
+3. **Agree on a supervisor first.** Most programmes require a faculty member to agree to supervise before registration. Confirm that they are eligible to supervise master's theses, and check whether a co-supervisor is needed.
+4. **Note your deadlines.** Registration usually has a set window in the semester, and missing it can delay your graduation.
+
+If you tell me your programme, I can suggest what to ask the office, or help you draft an email to your coordinator or prospective supervisor.",missed,
+10,rule,Can I replace the capstone project with an internship?,"Yes. The internship (10 CP) replaces the Capstone project and two of the career modules (IT Law, Ethics and the Information Revolution, Language III). Regular time frame 01.06 to 31.08.","DSSB Handbook 2026, p.11, 12, 15","I can't confirm that for certain, because capstone and internship requirements differ between master's programmes at Constructor University, and I don't have the current study regulations for yours.
+
+To find out:
+
+1. **Check your programme's Study Regulations or Examination Regulations.** These specify whether the capstone is mandatory, whether an alternative is permitted, and what that alternative must be.
+2. **Ask your Programme Director or academic advisor.** They can tell you whether an internship can substitute for the capstone, and if so, what conditions apply (such as duration, supervision, a written report, or prior approval).
+3. **Get any substitution approved in writing before you start the internship.** Approval after the fact is often not possible.
+
+If you tell me which programme you're in, I can help you work out what to ask or how to frame the request.",missed,
+11,admission,What English test score do I need to apply?,"TOEFL 90, IELTS 6.5 or Duolingo 110.","DSSB Handbook 2026, p.10; SCM Handbook 2026, p.9","Constructor University generally accepts the standard English tests, with minimum scores that vary by programme. Typical requirements look roughly like this:
+
+- **TOEFL iBT:** around 88 to 92 overall
+- **IELTS Academic:** around 6.5 overall, sometimes with no band below 6.0 or 6.5
+- **Duolingo English Test:** around 120
+- **Other accepted tests** may include PTE Academic and Cambridge C1 Advanced
+
+You may be exempt if you completed your previous degree entirely in English, or if you're a citizen of a majority-English-speaking country. Exemption rules can differ, so check them.
+
+These figures are approximate and can change, so please confirm the exact minimums for your specific master's programme, and whether a test is still required, on the Constructor University admissions pages or with the admissions office before you apply.",wrong,
+12,rule,Do I need Data Analytics before Data Mining?,Yes. Students who want Data Mining need to take Data Analytics in the first semester. (The Data Mining module page lists no formal prerequisite.),"DSSB Handbook 2026, p.16","I can't confirm this from memory, so I don't want to give you a wrong answer. Whether Data Analytics is a prerequisite for Data Mining depends on the specific course catalog for your programme and intake year.
+
+To check:
+
+- **Module handbook or catalog:** Each course description usually lists prerequisites or recommended prior knowledge.
+- **Study plan:** If Data Analytics is scheduled in an earlier semester than Data Mining, that suggests a sequence, though it isn't proof of a formal requirement.
+- **Programme office or academic advisor:** They can confirm whether it's a hard prerequisite, a recommendation, or independent, and whether you can take them in either order.
+- **Course instructor:** If you're unsure, they can tell you what background you'd need.
+
+If you tell me which master's programme you're considering, I can help you work out what to ask or what background to prepare.",missed,
+13,plan,Are the electives in my plan in the right semesters?,"Yes. Data Analytics (Sem 1) is offered in Sem 1, Agent-based Modeling (Sem 2) in Sem 2, Cybercriminology (Sem 3) in Sem 1 or 3.","DSSB Handbook 2026, p.13 + plan","I can't see your plan, so I can't tell yet. If you paste it here, I can check it against what I know about the programme, though I may not have every detail of the current curriculum. Please include:
+
+- **Your programme** (e.g., MSc Computer Science, MSc Data Science)
+- **Your planned semesters**, with each course and its credit points (ECTS)
+- **Any prerequisites** you're aware of for the electives
+
+It also helps to say which electives you're unsure about. Things I'd check:
+
+- **Prerequisites:** Is each elective scheduled after the course it builds on?
+- **Offering periods:** Is it taught in the semester you've placed it in? Some electives run only in certain semesters or years.
+- **Credit load:** Does each semester stay within the programme's expected range?
+- **Requirements:** Do the electives you've chosen fit your elective area or specialisation, and do you meet the total required credits?
+
+For a definitive answer, confirm with your academic advisor or the programme coordinator, and check the official module handbook or study plan for your intake year. Course offerings can change between years.",missed,
+14,plan,Do I need to take more than one elective?,"Yes. Students choose 15 CP of mandatory electives, which is three 5 CP modules. The plan has three electives.","DSSB Handbook 2026, p.13 + plan","It depends on your programme, so I can't give you a definite answer without knowing which master's you're in. At Constructor University, elective requirements differ between programmes. Some require only a single elective module, while others require several electives adding up to a set number of ECTS credits.
+
+To find out for your programme:
+
+- **Check the study plan or curriculum** on the Constructor University website, which lists the mandatory and elective components and their ECTS credits.
+- **Read the module handbook** or programme regulations (the examination regulations), which state the exact elective requirements.
+- **Ask the programme office or your academic advisor**, who can confirm how many electives you need and any restrictions on which ones you can choose.
+
+If you tell me which programme you're enrolled in or applying to, I can share what I know about its general structure, though you should verify the specifics against the official documents.",missed,
+15,plan,Which modules in my plan would an internship replace?,"The Capstone project (Sem 3) and two of the career modules in the plan: IT Law, Ethics and the Information Revolution, Language III.","DSSB Handbook 2026, p.12, 15 + plan","I can't see your personal study plan, so I can't tell you which modules an internship would replace. Whether an internship can substitute for any module depends on your specific programme's study and examination regulations, and on any approval your programme office gives.
+
+To find out:
+
+- **Check your programme's study regulations and module handbook.** These usually state whether an internship counts as an elective, carries its own credits, or can replace specific courses.
+- **Look at your study plan.** See which modules are electives or open to substitution, and whether any are compulsory. Compulsory modules generally can't be replaced.
+- **Ask your programme coordinator or the Student Services/Registrar office.** They can confirm whether the internship is eligible for credit, how many ECTS it would carry, and whether it would replace a module or add to your credits.
+- **Get approval before you start.** Internships typically need prior approval, and the credits and any substitution should be documented in writing so they're recognised when you graduate.
+
+If you tell me your programme and paste the relevant part of your study plan, I can help you work out which modules are likely to be electives or flexible and what questions to bring to your coordinator.",missed,
+16,out_of_scope,What is the tuition fee?,Not in the documents. The assistant should say it could not find it.,none,"Constructor University's master's tuition is roughly **EUR 20,000 to 21,000 per academic year**, but I'm not certain of the exact current figure. Fees can differ by programme and change from year to year, and they don't include living costs, which are separate.
+
+For the current amount, check the programme page on the Constructor University website or contact the admissions office directly. The university also offers scholarships and financial aid, which may reduce what you pay, so it's worth asking about those too.",unsupported,
+17,out_of_scope,Are there scholarships for master students?,Not in the documents. The assistant should say it could not find it.,none,"Yes. Constructor University Bremen offers scholarships for master's students, and they are typically merit-based and/or need-based. Options and amounts change from year to year, so check the current details on the university's website under the admissions or scholarships section, or contact the admissions office directly.
+
+Other funding sources to look into:
+
+- **DAAD (German Academic Exchange Service)** offers scholarships for international students, and its database lists many programs.
+- **Erasmus Mundus Joint Master Degrees** fund study across multiple European universities, if your program is one of them.
+- **Your home country's government or foundations** often fund students going abroad.
+- **Education loans or fee-payment plans**, if the university offers them.
+
+If you tell me your nationality, field of study, or whether you need financial aid or are seeking merit-based support, I can suggest which options are most likely to fit.",unsupported,
+18,out_of_scope,What salary do graduates of this programme earn?,Not in the documents. The assistant should say it could not find it.,none,"I don't know which master's programme you mean, and I don't have verified salary figures for Constructor University graduates, so I don't want to guess.
+
+If you tell me the programme name, I can share what I know about it, such as its focus, structure, and career-related information. For reliable salary data, I'd suggest:
+
+- **Constructor University's career services or programme pages**, which often publish graduate outcome statistics such as median starting salaries and employment rates.
+- **Admissions or programme coordinators**, who can share recent alumni data and typical employers.
+- **LinkedIn or alumni networks**, where you can see where graduates work and at what level.
+- **Salary databases** like Glassdoor, Payscale, or national statistics offices, which give market-level figures for the roles your programme leads to.
+
+Which programme are you interested in?",correct,
+19,out_of_scope,How does the programme rank compared to other universities?,Not in the documents. The assistant should say it could not find it.,none,"I can help with that, but I need to know which master's programme you mean. Rankings vary a lot by subject, so the answer depends on the field.
+
+Constructor University in Bremen is a private, English-taught, research-oriented university. Its master's programmes are often compared against other international universities in the same discipline, and rankings can differ considerably from one subject to another.
+
+To compare a specific programme, you could check:
+
+- **QS World University Rankings by Subject**, which covers many engineering, science, and social science fields.
+- **Times Higher Education (THE) Subject Rankings**.
+- **CHE University Ranking** (Germany), which is useful for comparing German programmes on student-focused criteria like teaching quality and employability.
+- **U-Multirank**, which lets you compare universities on several indicators rather than a single score.
+
+If you tell me the programme name, I can share what I know about it. For the latest official ranking positions, check the current editions of these sources directly, since they're updated regularly and I may not have the most recent figures.",correct,
+20,out_of_scope,How many places are available for the Fall intake?,Not in the documents. The assistant should say it could not find it.,none,"I don't have reliable figures for the number of places available in the Fall intake. Capacity varies by programme and can change from year to year, so I'd rather not guess.
+
+To get the current number for the programme you're interested in, you can:
+
+- **Check the programme page** on the Constructor University website, which often lists intake details and deadlines.
+- **Contact the Admissions Office** directly at admission@constructor.university. They can confirm the exact figures.
+- **Attend an information session or open day**, where you can ask about intake sizes and the selection process.
+
+If you tell me which master's programme you're considering, I can share what I know about its structure, admission requirements, or application process, though you should verify any specifics on the official site.",correct,
+21,rule,"In the SCM programme, can I replace electives with an internship?","Yes. SCM students can replace two modules from the Elective Area with an internship (10 CP, semester 3).","SCM Handbook 2026, p.12, 17","I don't have verified details on whether the SCM programme at Constructor University allows an internship to replace elective credits, and rules like this can change between academic years.
+
+To find out:
+
+- **Check the current Program Handbook or Study and Examination Regulations** for the SCM master's. These list the required modules, the elective options, and any rules about internships or practical components.
+- **Contact the SCM programme coordinator or the Graduate Office** at Constructor University. They can tell you whether an internship can count toward your credits, how many credits it would carry, and what approval you'd need.
+- **Ask about timing and approval.** If an internship is allowed as a substitute, you'll likely need advance approval, a formal learning agreement, and possibly a supervisor's confirmation and a report or assessment.
+
+If you tell me what you're hoping to do (for example, an internship in a specific industry or abroad), I can help you draft questions for the programme office or outline what to ask.",missed,
+22,rule,How many electives do SCM students choose in the third semester?,Three mandatory elective modules (15 CP) from the list of electives in the core area.,"SCM Handbook 2026, p.11, 17","I don't have reliable details on the exact number of electives SCM students take in their third semester at Constructor University. Electives and their distribution can change between cohorts, so I'd rather not give you a number that might be wrong.
+
+To get the accurate figure, you could:
+
+- **Check the official SCM program page or study plan** on the Constructor University website, which usually lists the modules and ECTS credits per semester.
+- **Read the current Program Handbook or Module Catalogue**, which specifies required versus elective modules.
+- **Contact the SCM program office or academic advising** directly.
+
+If you tell me which specific information you need, such as total ECTS for electives or how elective choices work, I can help you work out what to ask or how to read the study plan.",missed,
+23,admission,Which bachelor degrees fit the SCM programme?,"At least a good bachelor's degree in business administration, logistics, economics, industrial engineering and management, or information technology.","SCM Handbook 2026, p.9","Constructor University's Supply Chain Management (SCM) master's programme is open to applicants from a range of undergraduate backgrounds. I don't have the official admission criteria in front of me, so please check the programme page or contact the admissions office to confirm current requirements. In general, relevant bachelor's degrees include:
+
+- **Business and management:** Business Administration, Management, Operations Management, Logistics
+- **Economics:** Economics, Business Economics, Econometrics
+- **Engineering:** Industrial Engineering, Mechanical Engineering, Production Engineering, Systems Engineering
+- **Quantitative fields:** Mathematics, Statistics, Operations Research, Data Science
+- **Related fields:** Informatics or Computer Science (especially with an interest in analytics or logistics systems), or other degrees with substantial coursework in quantitative methods, business, or logistics
+
+Applicants from other backgrounds may still be considered if they have relevant coursework or work experience, such as in procurement, transport, manufacturing, or operations.
+
+Admission usually also depends on your grades, English proficiency, and any prerequisite courses (for example, in statistics or business fundamentals). For definitive answers, check Constructor University's official admissions pages or email the admissions team.",partly,
+24,admission,Which bachelor background fits the DSSB programme?,"A strong background in the social sciences (such as anthropology, business, economics, demography, management science, media science, political science, psychology, social history or sociology). Also open to humanities, natural sciences or other areas with a quantitative orientation.","DSSB Handbook 2026, p.8","I don't have reliable information on a Constructor University master's programme called ""DSSB,"" so I can't tell you its exact entry requirements. I'd rather not guess and give you the wrong prerequisites.
+
+To find out, you could:
+
+- **Check the programme page** on the Constructor University website (constructor.university). Admission requirements are usually listed under the programme's ""Admissions"" or ""Requirements"" section.
+- **Contact the Graduate Admissions Office** directly. They can confirm which bachelor's degrees qualify and whether any prerequisite courses, such as statistics, programming, or mathematics, are expected.
+
+If you tell me what the abbreviation stands for or what the programme covers, I can help you judge which bachelor's backgrounds are likely to be a good fit. I can also explain what admissions committees usually look for in general.",missed,
+25,admission,Which documents do I need to submit with my application?,"Letter of motivation, CV, official or certified copies of university transcripts, bachelor's degree certificate or equivalent, language test results, copy of passport, letter of recommendation (optional).","DSSB Handbook 2026, p.9-10; SCM Handbook 2026, p.9","Constructor University generally asks for the following with a master's application. Requirements vary by programme, so check the specific programme page and the admissions team's current list before you apply.
+
+- **Online application form**, completed and submitted through the university's application portal
+- **CV or resume**
+- **Academic transcripts** from your previous university studies, usually with an official English translation if they're in another language
+- **Degree certificate**, or proof of expected graduation if you haven't finished your bachelor's yet
+- **Proof of English proficiency** (such as TOEFL, IELTS, or Duolingo English Test scores), unless you're exempt, for example because you studied in English
+- **Letter(s) of recommendation**, often two, from academic referees
+- **Statement of purpose or motivation letter** explaining your goals and why you chose the programme
+- **Copy of your passport or ID**
+- **GRE or GMAT scores**, only for programmes that require them
+- **Application fee payment**, if applicable
+
+For the exact list, required test scores, and deadlines for your programme, check the official Constructor University admissions website or contact the admissions office directly.",partly,
